@@ -1,75 +1,39 @@
 
-# 📊 Customer Churn Analysis – Telecommunications
+## 8. Key Analytical Visualisations
 
-**GCI World 2026 | Final Assignment**
+### 8.1 Data Quality Assessment
 
-## 1. Project Overview
+**Missing Values Analysis**
 
-This project explores customer churn in the telecommunications industry, using data analysis and machine learning to identify factors associated with customer attrition and develop actionable customer retention strategies.
+Assessment of the 20 columns with the highest number of missing values to identify data quality issues and guide preprocessing.
 
-The study focuses on device lifecycle management and customer usage patterns within the Madagascar telecommunications market context.
+![Missing Values Analysis](missing-values-analysis.png)
 
-## 2. Project Objectives
+### 8.2 Exploratory Data Analysis
 
-- Analyse customer behaviour and service usage.
-- Identify key factors associated with customer churn.
-- Develop a machine learning model to predict churn.
-- Propose data-driven customer retention strategies.
+**Customer Behaviour Analysis**
 
-## 3. Dataset Overview
+Pairwise visualisation of customer tenure, revenue, usage, equipment age and churn status.
 
-The analysis uses two telecommunications datasets:
+![Customer Behaviour Pair Plot](customer-behaviour-pairplot.png)
 
-- Client Dataset: Customer demographics, account information and device characteristics.
-- Record Dataset: Usage history, revenue metrics, service quality and churn status.
+**Equipment Age: Stayers vs Churners**
 
-**Dataset size:** Approximately 100,000 customer records, with more than 100 variables after merging.
+Comparison of equipment age between retained and churned customers.
 
-## 4. Methodology
+![Equipment Age Comparison](equipment-age-churn-comparison.png)
 
-- Exploratory Data Analysis (EDA)
-- Customer behaviour and usage analysis
-- Data preparation and feature analysis
-- XGBoost classification model
-- Model performance evaluation
-- Feature importance analysis
+### 8.3 Machine Learning Results
 
-## 5. Key Findings
+**XGBoost Feature Importance**
 
-- **Equipment Age:** Churned customers had devices approximately 58 days older on average.
-- **Monthly Usage:** Churned customers used approximately 60 fewer minutes per month.
-- **Handset Price:** Churned customers had lower-priced handsets on average.
+Identification of the most influential features contributing to the model's predictions.
 
-The analysis also identified customer tenure, handset condition and usage changes as important churn predictors.
+![XGBoost Feature Importance](feature-importance.png)
 
-## 6. Model Performance
+**XGBoost Confusion Matrix**
 
-**XGBoost Classification Accuracy: 63.68%**
+Evaluation of the model's classification performance, with an overall accuracy of 63.68%.
 
-The model identified meaningful patterns associated with customer churn and provided analytical evidence to support business recommendations.
+![XGBoost Confusion Matrix](xgboost-confusion-matrix.png)
 
-## 7. Business Recommendations
-
-1. Device Upgrade Program – Offer proactive upgrades and replacement incentives.
-2. Usage-Based Retention – Monitor declining customer usage and develop targeted retention campaigns.
-3. High-Risk Customer Segmentation – Identify customers at risk of leaving and provide customised retention offers.
-
-## 8. Tools and Techniques
-
-- Python
-- Exploratory Data Analysis (EDA)
-- XGBoost
-- Machine Learning
-- Data Analysis
-- Predictive Analytics
-
-## 9. Project Deliverables
-
-- `notebook.ipynb` – Python analysis and modelling notebook.
-- `report.pdf` – Final GCI World project report.
-
-## 10. Programme
-
-GCI World 2026 – Spring Final Assignment.
-
-**Author:** Edino Richel Bemanana
